@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F0E9E4"/>
+  <ellipse cx="150" cy="210" rx="100" ry="25" fill="#E4DAD3"/>
+  <path d="M80 200 Q80 155 130 140 L210 135 Q250 150 230 200 Z" fill="#4A7FB5" stroke="#2A5A8A" stroke-width="2"/>
+  <rect x="130" y="155" width="60" height="12" rx="3" fill="#F0A0C0"/>
+  <text x="150" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7A6D6A">KLIN</text>
+</svg>

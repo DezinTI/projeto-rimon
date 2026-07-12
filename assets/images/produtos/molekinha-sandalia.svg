@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F0E9E4"/>
+  <ellipse cx="150" cy="200" rx="95" ry="26" fill="#E4DAD3"/>
+  <path d="M75 195 Q75 150 150 140 Q225 150 225 195" fill="#F0A0C0" stroke="#C06080" stroke-width="2"/>
+  <circle cx="150" cy="165" r="8" fill="#FFD700" opacity="0.7"/>
+  <circle cx="135" cy="175" r="5" fill="#FFD700" opacity="0.5"/>
+  <circle cx="165" cy="172" r="6" fill="#FFD700" opacity="0.6"/>
+  <text x="150" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7A6D6A">Molekinha</text>
+</svg>

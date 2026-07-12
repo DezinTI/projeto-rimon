@@ -1,0 +1,14 @@
+# Dependências locais (ex.: npx serve)
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Ambiente / secrets
+.env
+.env.*
+
+# Editores
+.vscode/
+.idea/

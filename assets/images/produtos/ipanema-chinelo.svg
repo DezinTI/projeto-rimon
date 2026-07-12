@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F0E9E4"/>
+  <ellipse cx="150" cy="205" rx="115" ry="26" fill="#E4DAD3"/>
+  <path d="M60 200 L240 200 L230 175 L70 175 Z" fill="#1A1A1A"/>
+  <rect x="130" y="155" width="40" height="25" rx="4" fill="#333"/>
+  <text x="150" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7A6D6A">Ipanema</text>
+</svg>

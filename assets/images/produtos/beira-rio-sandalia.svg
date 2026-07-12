@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F0E9E4"/>
+  <ellipse cx="150" cy="200" rx="105" ry="28" fill="#E4DAD3"/>
+  <path d="M70 195 Q70 140 150 125 Q230 140 230 195" fill="#D4B8A8" stroke="#7A0D1B" stroke-width="2"/>
+  <text x="150" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7A6D6A">Beira Rio</text>
+</svg>

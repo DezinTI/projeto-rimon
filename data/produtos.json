@@ -1,0 +1,103 @@
+{
+  "loja": {
+    "nome": "Rimon Calçados & Vestuários",
+    "tagline": "Vestindo sucesso, calçando confiança.",
+    "instagram": "@rimonvest"
+  },
+  "produtos": [
+    {
+      "id": "vizzano-sandalia-rasteira-cristal",
+      "nome": "Sandália Rasteira Cristal",
+      "marca": "Vizzano",
+      "categoria": "feminino",
+      "preco": 129.9,
+      "descricao": "Sandália rasteira feminina com detalhe cristal. Conforto e elegância para o dia a dia.",
+      "imagem": "assets/images/produtos/vizzano-sandalia.svg",
+      "cores": [
+        { "nome": "Rosa", "hex": "#E8A2B0" },
+        { "nome": "Preto", "hex": "#1A1A1A" }
+      ],
+      "tamanhos": [34, 35, 36, 37, 38, 39],
+      "disponivel": true,
+      "tag": "NOVIDADE"
+    },
+    {
+      "id": "via-uno-tenis-casual-branco",
+      "nome": "Tênis Casual Branco",
+      "marca": "Via Uno",
+      "categoria": "feminino",
+      "preco": 189.9,
+      "descricao": "Tênis casual branco com detalhe marrom. Versátil para looks do dia a dia.",
+      "imagem": "assets/images/produtos/via-uno-tenis.svg",
+      "cores": [
+        { "nome": "Branco/Marrom", "hex": "#F5F0E8" }
+      ],
+      "tamanhos": [34, 35, 36, 37, 38, 39, 40],
+      "disponivel": true,
+      "tag": ""
+    },
+    {
+      "id": "klin-tenis-infantil-velcro",
+      "nome": "Tênis Infantil Velcro",
+      "marca": "KLIN",
+      "categoria": "infantil",
+      "preco": 99.9,
+      "descricao": "Tênis infantil com fechamento em velcro. Prático e confortável para os pequenos.",
+      "imagem": "assets/images/produtos/klin-tenis.svg",
+      "cores": [
+        { "nome": "Azul", "hex": "#4A7FB5" },
+        { "nome": "Rosa", "hex": "#E8A2B0" }
+      ],
+      "tamanhos": [26, 27, 28, 29, 30, 31],
+      "disponivel": true,
+      "tag": ""
+    },
+    {
+      "id": "beira-rio-sandalia-feminina",
+      "nome": "Sandália Feminina Comfort",
+      "marca": "Beira Rio",
+      "categoria": "feminino",
+      "preco": 79.9,
+      "descricao": "Sandália confortável para uso diário. Solado macio e design atemporal.",
+      "imagem": "assets/images/produtos/beira-rio-sandalia.svg",
+      "cores": [
+        { "nome": "Nude", "hex": "#D4B8A8" },
+        { "nome": "Preto", "hex": "#1A1A1A" }
+      ],
+      "tamanhos": [34, 35, 36, 37, 38],
+      "disponivel": true,
+      "tag": ""
+    },
+    {
+      "id": "ipanema-chinelo-slide",
+      "nome": "Chinelo Slide",
+      "marca": "Ipanema",
+      "categoria": "unissex",
+      "preco": 49.9,
+      "descricao": "Chinelo slide confortável para toda a família. Leve e resistente.",
+      "imagem": "assets/images/produtos/ipanema-chinelo.svg",
+      "cores": [
+        { "nome": "Preto", "hex": "#1A1A1A" },
+        { "nome": "Branco", "hex": "#F5F5F5" }
+      ],
+      "tamanhos": [35, 36, 37, 38, 39, 40, 41, 42],
+      "disponivel": true,
+      "tag": ""
+    },
+    {
+      "id": "molekinha-sandalia-infantil",
+      "nome": "Sandália Infantil Glitter",
+      "marca": "Molekinha",
+      "categoria": "infantil",
+      "preco": 69.9,
+      "descricao": "Sandália infantil feminina com detalhe glitter. Fofa e confortável.",
+      "imagem": "assets/images/produtos/molekinha-sandalia.svg",
+      "cores": [
+        { "nome": "Rosa Glitter", "hex": "#F0A0C0" }
+      ],
+      "tamanhos": [26, 27, 28, 29, 30, 31, 32],
+      "disponivel": true,
+      "tag": "NOVIDADE"
+    }
+  ]
+}

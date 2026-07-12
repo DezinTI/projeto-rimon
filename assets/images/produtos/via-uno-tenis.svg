@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F0E9E4"/>
+  <ellipse cx="150" cy="210" rx="120" ry="28" fill="#E4DAD3"/>
+  <path d="M70 200 Q70 150 120 130 L200 125 Q250 140 240 200 Z" fill="#F5F0E8" stroke="#8B7355" stroke-width="2"/>
+  <path d="M120 130 L200 125 L210 160 L110 165 Z" fill="#E8E0D4"/>
+  <text x="150" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#7A6D6A">Via Uno</text>
+</svg>
